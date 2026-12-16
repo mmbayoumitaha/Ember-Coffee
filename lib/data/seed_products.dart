@@ -1,0 +1,113 @@
+import '../core/constants/images.dart';
+import 'models/product.dart';
+
+const int kSeedVersion = 1;
+
+const List<Product> seedProducts = [
+  Product(
+    id: 'yirgacheffe-kochere',
+    name: 'Yirgacheffe Kochere',
+    region: 'Gedeb',
+    country: 'Ethiopia',
+    altitude: 2050,
+    process: 'Washed, Sun-Dried',
+    roast: 'Medium',
+    price: 22.00,
+    weight: '250g',
+    notes: ['Bergamot', 'Peach', 'Honey'],
+    description:
+        'Bright bergamot aromatics, ripe white peach, and raw wildflower honey with a clean, lingering tea-like finish.',
+    imageUrl: EmberImages.yirgacheffe,
+    featured: true,
+  ),
+  Product(
+    id: 'antigua-volcan',
+    name: 'Antigua Volcan',
+    region: 'Antigua',
+    country: 'Guatemala',
+    altitude: 1600,
+    process: 'Washed',
+    roast: 'Medium-Dark',
+    price: 19.00,
+    weight: '340g',
+    notes: ['Dark cacao', 'Roasted almond', 'Plum'],
+    description:
+        'Grown in volcanic soil and roasted a touch darker to bring out dark cacao and toasted almond, finishing with a soft plum sweetness.',
+    imageUrl: EmberImages.antigua,
+  ),
+  Product(
+    id: 'huila-pink-bourbon',
+    name: 'Huila Pink Bourbon',
+    region: 'Huila',
+    country: 'Colombia',
+    altitude: 1750,
+    process: 'Washed',
+    roast: 'Light',
+    price: 21.00,
+    weight: '250g',
+    notes: ['Blood orange', 'Hibiscus', 'Cane sugar'],
+    description:
+        'A rare Pink Bourbon lot with juicy blood orange acidity, floral hibiscus, and a syrupy cane sugar sweetness.',
+    imageUrl: EmberImages.huila,
+  ),
+  Product(
+    id: 'nyeri-kamwangi',
+    name: 'Nyeri Kamwangi',
+    region: 'Nyeri',
+    country: 'Kenya',
+    altitude: 1800,
+    process: 'Washed',
+    roast: 'Light-Medium',
+    price: 23.00,
+    weight: '250g',
+    notes: ['Blackcurrant', 'Grapefruit', 'Brown spice'],
+    description:
+        'Classic Kenyan intensity: vivid blackcurrant and grapefruit acidity layered over warm brown spice.',
+    imageUrl: EmberImages.nyeri,
+  ),
+  Product(
+    id: 'tarrazu-la-mina',
+    name: 'Tarrazu La Mina',
+    region: 'Tarrazu',
+    country: 'Costa Rica',
+    altitude: 1650,
+    process: 'Honey',
+    roast: 'Medium',
+    price: 18.00,
+    weight: '340g',
+    notes: ['Toasted hazelnut', 'Caramel', 'Apricot'],
+    description:
+        'Honey-processed for a round, easy-drinking cup: toasted hazelnut and caramel with a bright apricot finish.',
+    imageUrl: EmberImages.tarrazu,
+  ),
+  Product(
+    id: 'guji-hambela',
+    name: 'Guji Hambela',
+    region: 'Guji',
+    country: 'Ethiopia',
+    altitude: 2100,
+    process: 'Natural',
+    roast: 'Light',
+    price: 24.00,
+    weight: '250g',
+    notes: ['Strawberry', 'Jasmine', 'Honey'],
+    description:
+        'A naturally processed lot with ripe strawberry, jasmine blossom, and a honeyed, silky body.',
+    imageUrl: EmberImages.onboardingBeans,
+  ),
+  Product(
+    id: 'sumatra-mandheling',
+    name: 'Sumatra Mandheling',
+    region: 'North Sumatra',
+    country: 'Indonesia',
+    altitude: 1300,
+    process: 'Wet-Hulled',
+    roast: 'Dark',
+    price: 17.00,
+    weight: '340g',
+    notes: ['Cedar', 'Dark chocolate', 'Tobacco'],
+    description:
+        'Wet-hulled and roasted dark for a heavy body with cedar, bittersweet chocolate, and a long, earthy finish.',
+    imageUrl: EmberImages.onboardingCup,
+  ),
+];
