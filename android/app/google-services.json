@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "377531598700",
+    "project_id": "ember-coffee",
+    "storage_bucket": "ember-coffee.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:377531598700:android:63a6cbda7b14a994fc9549",
+        "android_client_info": {
+          "package_name": "com.example.ember_coffee"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "377531598700-ktkifrfu4lo0p4a55jvvc78l547n967v.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.ember_coffee",
+            "certificate_hash": "6c26e4184e6223cf18348e344ccb5cf2bc5052cc"
+          }
+        },
+        {
+          "client_id": "377531598700-kufrcj1lbd3ho6gqjm2mo0epe36jfbj8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAcwYkPKAVF-lvqnR4oVPaaIL08J3hYQek"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "377531598700-kufrcj1lbd3ho6gqjm2mo0epe36jfbj8.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "377531598700-s5rq74ke8bld3l7ilkp5kkkjqru3vm72.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.emberCoffee"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
