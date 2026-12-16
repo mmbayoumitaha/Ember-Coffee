@@ -3,8 +3,6 @@ import 'package:google_fonts/google_fonts.dart';
 
 import 'app_colors.dart';
 
-/// Typography tokens from the EMBER design system.
-/// Headlines: Barlow Condensed. Body & labels: Commissioner.
 class AppText {
   AppText._();
 

@@ -1,5 +1,4 @@
-/// Bundled photos shipped inside the app (assets/images/), so the UI works
-/// offline and never depends on an external link.
+
 class EmberImages {
   EmberImages._();
 

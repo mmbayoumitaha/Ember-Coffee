@@ -26,7 +26,7 @@ class AppTheme {
         bodyColor: AppColors.onSurface,
         displayColor: AppColors.onSurface,
       ),
-      // Flat hairline architecture: no ripples, no shadows.
+
       splashFactory: NoSplash.splashFactory,
       highlightColor: Colors.transparent,
       hoverColor: Colors.transparent,

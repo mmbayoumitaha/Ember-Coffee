@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 
-/// EMBER design-system colors (warm dark, single amber accent).
 class AppColors {
   AppColors._();
 
@@ -14,6 +13,5 @@ class AppColors {
   static const Color outline = Color(0xFF2E2A24);
   static const Color danger = Color(0xFFD46A5E);
 
-  /// onSurfaceVariant at 60% opacity (input hints).
   static const Color hint = Color(0x999A9082);
 }
