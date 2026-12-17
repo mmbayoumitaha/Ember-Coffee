@@ -4,6 +4,21 @@ A Flutter app built for the **Al Aamir Tech Flutter Developer Internship** techn
 Concept: a specialty coffee roastery where users browse single-origin roasts and build a subscription.
 The UI follows a warm-dark, flat "hairline" design system (designed in Google Stitch).
 
+## Screenshots
+
+Real screenshots of the running app (Flutter web build, 390x844).
+
+<p>
+<img src="docs/screenshots/01-onboarding.png" width="220" />
+<img src="docs/screenshots/02-login.png" width="220" />
+<img src="docs/screenshots/03-home.png" width="220" />
+</p>
+<p>
+<img src="docs/screenshots/04-product.png" width="220" />
+<img src="docs/screenshots/05-subscription.png" width="220" />
+<img src="docs/screenshots/06-settings.png" width="220" />
+</p>
+
 ## Screens
 
 | # | Screen | Notes |
